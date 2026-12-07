@@ -100,9 +100,28 @@ img {
   /* màu của lớp padding, ví dụ: white */
 }
 
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Điện thoại: 1 ảnh/hàng */
 .flex img {
-  width: 367px;
-  /* ví dụ: 300px hoặc 22% */
+  width: 80%;
+}
+
+@media (min-width: 600px) {
+  .flex img {
+    width: 45%;   /* 2 ảnh/hàng */
+  }
+}
+
+@media (min-width: 992px) {
+  .flex img {
+    width: 15%;   /* 4 ảnh/hàng */
+  }
 }
 
 img {
@@ -136,9 +155,36 @@ nav a:hover {
   }
 }
 
-/* Máy tính */
+/* ===== Điện thoại (CSS gốc) ===== */
+nav {
+  background-color: lightsteelblue;
+  display: block;
+  width: 100%;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  gap: 10px;
+  padding: 0;
+}
+
+header img {
+  width: 40%;
+}
+
+/* ===== Máy tính ===== */
 @media (min-width: 992px) {
   .grid {
-    grid-template-columns: 1fr 1fr 1fr;  /* 3 cột bằng nhau */
+    grid-template-columns: 1fr 1fr 1fr;
   }
-}
+  nav {                      /* ← chuyển vào ĐÂY */
+    display: inline-block;
+    width: 80%;
+  }
+  header img {               /* ← và ĐÂY */
+    width: 15%;
+  }
+}                          
