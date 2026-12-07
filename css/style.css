@@ -122,3 +122,23 @@ nav a:hover {
   border-radius: 15px;
   /* khác với giá trị bo góc trong khối img */
 }
+/* Điện thoại: 1 cột */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;   /* 1 cột chiếm hết chiều rộng */
+  gap: 20px;                     /* thay row-gap 120px cho gọn */
+}
+
+/* Máy tính bảng */
+@media (min-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;  /* 2 cột bằng nhau */
+  }
+}
+
+/* Máy tính */
+@media (min-width: 992px) {
+  .grid {
+    grid-template-columns: 1fr 1fr 1fr;  /* 3 cột bằng nhau */
+  }
+}
