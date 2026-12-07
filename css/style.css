@@ -193,6 +193,10 @@ header img {
     width: 15%;
   }
 }  
-
+.video iframe {
+  width: 100%;            /* rộng bằng khung chứa */
+  aspect-ratio: 16 / 9;
+  border: none;
+}
 
                       
