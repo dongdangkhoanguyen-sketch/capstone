@@ -1,6 +1,10 @@
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   font-size: 150%;
+  margin: 0;                 /* bỏ lề mặc định 8px, nếu không sẽ bị dư thanh cuộn */
+  display: flex;              /* biến body thành flex */
+  flex-direction: column;       /* xếp header, main, footer theo cột dọc */
+  min-height: 100vh;
 }
 
 header {
@@ -14,6 +18,7 @@ footer {
 main {
   background-color: aliceblue;
   font-size: medium;
+  flex: 1;
 }
 
 nav {
@@ -187,4 +192,7 @@ header img {
   header img {               /* ← và ĐÂY */
     width: 15%;
   }
-}                          
+}  
+
+
+                      
