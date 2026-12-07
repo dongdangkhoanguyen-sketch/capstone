@@ -1,0 +1,124 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 150%;
+}
+
+header {
+  background-color: lightcyan;
+}
+
+footer {
+  background-color: lightblue;
+}
+
+main {
+  background-color: aliceblue;
+  font-size: medium;
+}
+
+nav {
+  background-color: lightsteelblue;
+  display: inline-block;
+  width: 80%;
+  vertical-align: top;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: gold;
+  padding: 15px;
+  border-radius: 12px;
+
+}
+
+header img {
+  width: 15%;
+  vertical-align: top;
+}
+
+/*
+li {
+  display: inline-block;
+  width: 300px;
+  text-align: center;
+}
+*/
+h1 {
+  text-align: center;
+  font-family: Arial;
+  color: navy;
+}
+
+p {
+  line-height: 1.5;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: center;
+  align-items: center;
+  row-gap: 120px;
+}
+
+.grid img {
+  width: 100%;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  /* thử: nowrap, rồi wrap */
+  justify-content: center;
+  /* thử: center, space-between, space-evenly */
+}
+
+.skip-link {
+  position: absolute;
+  left: -1000px;
+}
+
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+}
+
+img {
+  border: 5px solid whitesmoke;
+  /* ví dụ: 3px solid orange */
+  padding: 10px;
+  /* ví dụ: 8px */
+  border-radius: 15px;
+  /* ví dụ: 15px */
+  background-color: blanchedalmond;
+  /* màu của lớp padding, ví dụ: white */
+}
+
+.flex img {
+  width: 367px;
+  /* ví dụ: 300px hoặc 22% */
+}
+
+img {
+  /* các thuộc tính cũ giữ nguyên, thêm dòng này: */
+  transition: transform 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+nav a:hover {
+  background-color: grey;
+}
+
+.flex img:nth-child(even) {
+  border-radius: 15px;
+  /* khác với giá trị bo góc trong khối img */
+}
