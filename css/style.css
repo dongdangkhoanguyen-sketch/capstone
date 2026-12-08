@@ -67,12 +67,11 @@ p {
   line-height: 1.5;
 }
 
+/* SỬA 1: thay .grid cũ (40% 40%) bằng bản điện thoại 1 cột */
 .grid {
   display: grid;
-  grid-template-columns: 40% 40%;
-  justify-content: center;
-  align-items: center;
-  row-gap: 120px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
 }
 
 .grid img {
@@ -155,17 +154,11 @@ nav a:hover {
   border-radius: 15px;
   /* khác với giá trị bo góc trong khối img */
 }
-/* Điện thoại: 1 cột */
-.grid {
-  display: grid;
-  grid-template-columns: 1fr;   /* 1 cột chiếm hết chiều rộng */
-  gap: 20px;                     /* thay row-gap 120px cho gọn */
-}
 
-/* Máy tính bảng */
-@media (min-width: 600px) {
-  
-}
+/* SỬA 2: đã XOÁ khối ".grid { grid-template-columns: 1fr; ... }" ở đây
+   (nó nằm sau media query nên đè mất 2 cột / 3 cột) */
+
+/* SỬA 3: đã XOÁ khối "@media (min-width: 600px) { }" rỗng ở đây */
 
 /* ===== Điện thoại (CSS gốc) ===== */
 nav {
@@ -211,5 +204,3 @@ header img {
   aspect-ratio: 16 / 9;
   border: none;
 }
-
-                      
