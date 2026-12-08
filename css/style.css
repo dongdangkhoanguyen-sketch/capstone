@@ -124,12 +124,18 @@ img {
   .flex img {
     width: 45%;   /* 2 ảnh/hàng */
   }
+  .grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
 }
 
 @media (min-width: 992px) {
   .flex img {
     width: 15%;   /* 4 ảnh/hàng */
   }
+  .grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+}
 }
 
 img {
@@ -158,9 +164,7 @@ nav a:hover {
 
 /* Máy tính bảng */
 @media (min-width: 600px) {
-  .grid {
-    grid-template-columns: 1fr 1fr;  /* 2 cột bằng nhau */
-  }
+  
 }
 
 /* ===== Điện thoại (CSS gốc) ===== */
@@ -193,9 +197,7 @@ header img {
   nav ul {
     display: flex;      /* máy tính: menu luôn hiện */
   }
-  .grid {
-    grid-template-columns: 1fr 1fr 1fr;
-  }
+  
   nav {                      /* ← chuyển vào ĐÂY */
     display: inline-block;
     width: 80%;
